@@ -73,7 +73,7 @@ Aktueller Status der Anlage
 
 4. Webanbindung über ESP32:
 
-WLAN-Verbindung über WLAN-788722
+
 
 Verbindung zur Webseite jahresarbeit-jacob.netlify.app
 
